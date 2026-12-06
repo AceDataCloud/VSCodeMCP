@@ -53,7 +53,7 @@ function activate(context) {
         picked: selected.has(service.id),
         id: service.id,
       })),
-      { canPickMany: true, title: "Choose your Ace Data Cloud MCP services" },
+      { canPickMany: true, title: "Choose services for AceDataCloud Toolbox MCP" },
     );
     if (!choices) return;
     await vscode.workspace.getConfiguration("acedatacloud.bundle").update(
@@ -85,7 +85,7 @@ function activate(context) {
     ),
     resolveMcpServerDefinition: async (server) => {
       const service = selectedServices().find((item) => item.url === server.uri.toString());
-      if (!service) throw new Error("Unknown or disabled Ace Data Cloud MCP endpoint.");
+      if (!service) throw new Error("Unknown or disabled AceDataCloud Toolbox MCP endpoint.");
       let token = await readCredential(context, service);
       if (!token) {
         const platform = service.credential === "platform";

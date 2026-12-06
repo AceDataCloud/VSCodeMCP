@@ -1,5 +1,10 @@
 # Changelog
 
+## Final release
+
+Renamed the multi-service bundle to AceDataCloud Toolbox MCP and retired it. See the [migration guide](README.md) for platform account management and individual media extensions.
+
+
 ## [2026.1004.0] - 2026-10-04
 
 - Restore the combined MCP toolbox as `acedatacloud.mcp-toolbox`, displayed as Ace Data Cloud MCP.
