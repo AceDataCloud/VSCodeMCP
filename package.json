@@ -1,7 +1,7 @@
 {
   "name": "mcp-toolbox",
-  "displayName": "Ace Data Cloud MCP",
-  "description": "One MCP toolbox for AI chat, images, video, music, search and account management. Choose from 27 hosted Ace Data Cloud services.",
+  "displayName": "AceDataCloud Toolbox MCP",
+  "description": "Retired multi-service toolbox. Use AceDataCloud MCP for account, application and order management, or an individual extension for a media service.",
   "version": "2026.1004.0",
   "publisher": "acedatacloud",
   "icon": "icon.png",
@@ -48,38 +48,38 @@
     "mcpServerDefinitionProviders": [
       {
         "id": "acedatacloud.bundle",
-        "label": "Ace Data Cloud MCP"
+        "label": "AceDataCloud Toolbox MCP"
       }
     ],
     "commands": [
       {
         "command": "acedatacloud.bundle.selectServices",
         "title": "Choose MCP Services",
-        "category": "Ace Data Cloud"
+        "category": "AceDataCloud Toolbox MCP"
       },
       {
         "command": "acedatacloud.bundle.setApiKey",
         "title": "Set Shared API Key",
-        "category": "Ace Data Cloud"
+        "category": "AceDataCloud Toolbox MCP"
       },
       {
         "command": "acedatacloud.bundle.setServiceApiKey",
         "title": "Set Service API Key",
-        "category": "Ace Data Cloud"
+        "category": "AceDataCloud Toolbox MCP"
       },
       {
         "command": "acedatacloud.bundle.setPlatformToken",
         "title": "Set Account Platform Token",
-        "category": "Ace Data Cloud"
+        "category": "AceDataCloud Toolbox MCP"
       },
       {
         "command": "acedatacloud.bundle.clearCredentials",
         "title": "Clear Saved Credentials",
-        "category": "Ace Data Cloud"
+        "category": "AceDataCloud Toolbox MCP"
       }
     ],
     "configuration": {
-      "title": "Ace Data Cloud MCP",
+      "title": "AceDataCloud Toolbox MCP",
       "properties": {
         "acedatacloud.bundle.services": {
           "type": "array",
@@ -158,7 +158,7 @@
             "veo"
           ],
           "scope": "window",
-          "markdownDescription": "Hosted MCP services available to Copilot Chat. Use **Ace Data Cloud: Choose MCP Services** to change this list. Account management uses a separate platform token."
+          "markdownDescription": "Hosted MCP services available to Copilot Chat. Use **AceDataCloud Toolbox MCP: Choose MCP Services** to change this list. Account management uses a separate platform token."
         }
       }
     }

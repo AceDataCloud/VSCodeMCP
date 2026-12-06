@@ -1,10 +1,6 @@
 name: Publish VS Code Extension
 
 on:
-  push:
-    branches: [main]
-  repository_dispatch:
-    types: [mcp-updated]
   workflow_dispatch:
 
 permissions:
@@ -47,8 +43,3 @@ jobs:
           npx vsce publish --packagePath "mcp-toolbox-${VERSION}.vsix"
       - name: Verify public Marketplace version
         run: node scripts/verify-marketplace.js "$VERSION"
-      - name: Publish to Open VSX Registry
-        if: vars.OVSX_ENABLED == 'true'
-        env:
-          OVSX_PAT: ${{ secrets.OVSX_PAT }}
-        run: npx --yes ovsx publish "mcp-toolbox-${VERSION}.vsix" --pat "$OVSX_PAT"
